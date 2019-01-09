@@ -1,3 +1,22 @@
+1. [Defining the overlay](#defining-the-overlay)
+    * [The overlay props](#the-overlay-props)
+        * [`transition`](#transition)
+        * [`penetrable`](#penetrable)
+1. [Defining Context Menus](#defining-context-menus)
+    * [The Context Menus props](#the-context-menus-props)
+        * [`transition`](#transition-1)
+        * [`shift`](#shift)
+        * [`delay`](#delay)
+    * [The Context Menus custom events](#the-context-menus-custom-events)
+        * [`@opened`](#opened)
+        * [`@closed`](#closed)
+1. [Defining items](#defining-items)
+1. [Opening a Context Menu](#opening-a-context-menu)
+    * [The `v-context-menu` directive's modifiers](#the-v-context-menu-directives-modifiers)
+    * [Opening a Context Menu as a nested one](#opening-a-context-menu-as-a-nested-one)
+
+***
+
 There're 3 components added to your app by the plugin:
 * `<vccm-overlay>`
 * `<context-menu>`
